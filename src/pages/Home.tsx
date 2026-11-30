@@ -15,7 +15,6 @@ import ScrollReveal from '../components/ScrollReveal';
 
 const Home: React.FC = () => {
   const navigate = useNavigate();
-
   const [currentImage, setCurrentImage] = useState(0);
 
   const slides = [
@@ -36,7 +35,6 @@ const Home: React.FC = () => {
 
     return () => clearInterval(timer);
   }, [slides.length]);
-
 
   /* =========================================================
      IMPORTANT DATES HASH NAVIGATION
@@ -65,7 +63,6 @@ const Home: React.FC = () => {
       window.removeEventListener('hashchange', scrollToAnchor);
     };
   }, []);
-
 
   return (
     <div className="min-h-screen bg-white">
@@ -99,7 +96,6 @@ const Home: React.FC = () => {
             translate-x-20
           "
         />
-
 
         <div
           className="
@@ -159,18 +155,22 @@ const Home: React.FC = () => {
                 "
               >
                 <Globe className="w-3 h-3 mr-2" />
-
                 International Conference 2026
               </div>
-
 
               {/* Logo and Main Heading */}
               <div className="flex items-center justify-center lg:justify-start space-x-4 sm:space-x-5 mb-4">
                 <img
                   src="/icngmr.png"
                   alt="ICNGMR Logo"
-                  className="h-12 sm:h-16 md:h-20 lg:h-24 w-auto object-contain bg-white rounded-xl sm:rounded-2xl shadow-sm border border-slate-100 p-1 sm:p-2"
+                  className="
+                    h-12 sm:h-16 md:h-20 lg:h-24
+                    w-auto object-contain bg-white
+                    rounded-xl sm:rounded-2xl shadow-sm
+                    border border-slate-100 p-1 sm:p-2
+                  "
                 />
+
                 <h1
                   className="
                     text-4xl
@@ -186,7 +186,6 @@ const Home: React.FC = () => {
                 </h1>
               </div>
 
-
               <h2
                 className="
                   text-xl
@@ -201,7 +200,6 @@ const Home: React.FC = () => {
                 Next Generation Machine learning and
                 Reconfigurable intelligence
               </h2>
-
 
               <p
                 className="
@@ -220,7 +218,6 @@ const Home: React.FC = () => {
                 Join global thought leaders at VBIT to explore
                 the next frontier of adaptive AI architectures.
               </p>
-
 
               {/* CTA */}
               <div
@@ -276,8 +273,91 @@ const Home: React.FC = () => {
 
               </div>
 
-            </ScrollReveal>
+              {/* =================================================
+                  HYBRID MODE ANNOUNCEMENT
+              ================================================== */}
 
+              <div className="mt-5 flex justify-center lg:justify-start">
+                <div
+                  className="
+                    group
+                    relative
+                    inline-flex
+                    items-center
+                    gap-3
+                    overflow-hidden
+                    rounded-xl
+                    border
+                    border-sky-200
+                    bg-white
+                    px-4
+                    sm:px-5
+                    py-3
+                    shadow-sm
+                    hover:shadow-lg
+                    hover:shadow-sky-100
+                    hover:border-sky-400
+                    hover:-translate-y-1
+                    transition-all
+                    duration-500
+                  "
+                >
+                  {/* Subtle background */}
+                  <div
+                    className="
+                      absolute
+                      inset-0
+                      bg-gradient-to-r
+                      from-sky-50
+                      via-white
+                      to-blue-50
+                      opacity-70
+                      group-hover:opacity-100
+                      transition-opacity
+                      duration-500
+                    "
+                  />
+
+                  {/* Static Status Indicator */}
+                  <div className="relative flex items-center justify-center">
+                    <span className="relative h-2.5 w-2.5 rounded-full bg-emerald-500" />
+                  </div>
+
+                  {/* Hybrid Mode Text */}
+                  <div className="relative flex flex-col text-left">
+                    <span
+                      className="
+                        text-[9px]
+                        sm:text-[10px]
+                        font-extrabold
+                        uppercase
+                        tracking-[0.18em]
+                        text-slate-400
+                      "
+                    >
+                      Conference Participation
+                    </span>
+
+                    <span
+                      className="
+                        text-sm
+                        sm:text-base
+                        font-black
+                        text-slate-800
+                        tracking-tight
+                      "
+                    >
+                      Hybrid Mode
+                      <span className="text-sky-500 mx-1.5">:</span>
+                      <span className="text-sky-600">
+                        Offline &amp; Online
+                      </span>
+                    </span>
+                  </div>
+                </div>
+              </div>
+
+            </ScrollReveal>
 
             {/* =================================================
                 CINEMATIC SLIDESHOW
@@ -296,11 +376,13 @@ const Home: React.FC = () => {
               "
             >
 
-              <div className="
-                relative
-                w-full
-                max-w-[800px]
-              ">
+              <div
+                className="
+                  relative
+                  w-full
+                  max-w-[800px]
+                "
+              >
 
                 {/* Floating Glow */}
                 <div
@@ -316,7 +398,6 @@ const Home: React.FC = () => {
                     animate-pulse
                   "
                 />
-
 
                 {/* Slideshow */}
                 <div
@@ -372,7 +453,6 @@ const Home: React.FC = () => {
                     </div>
                   ))}
 
-
                   <div
                     className="
                       absolute
@@ -386,7 +466,6 @@ const Home: React.FC = () => {
                   />
 
                 </div>
-
 
                 {/* Progress Indicators */}
                 <div
@@ -430,20 +509,21 @@ const Home: React.FC = () => {
         </div>
       </section>
 
-
       {/* =====================================================
           ABOUT SECTION
       ====================================================== */}
 
       <section className="py-16 sm:py-20 bg-white">
 
-        <div className="
-          max-w-7xl
-          mx-auto
-          px-4
-          sm:px-6
-          lg:px-12
-        ">
+        <div
+          className="
+            max-w-7xl
+            mx-auto
+            px-4
+            sm:px-6
+            lg:px-12
+          "
+        >
 
           {/* Heading */}
           <ScrollReveal
@@ -477,7 +557,6 @@ const Home: React.FC = () => {
             />
 
           </ScrollReveal>
-
 
           {/* About Content */}
           <ScrollReveal
@@ -529,7 +608,6 @@ const Home: React.FC = () => {
                 Intelligent Systems.
               </p>
 
-
               <p
                 className="
                   text-sm
@@ -554,7 +632,6 @@ const Home: React.FC = () => {
                 foster collaboration between academia, research
                 organizations and industry.
               </p>
-
 
               <p
                 className="
@@ -584,19 +661,12 @@ const Home: React.FC = () => {
 
           </ScrollReveal>
 
-
-          {/* =================================================
-              IMPORTANT:
-              DO NOT WRAP TIMELINE IN ScrollReveal
-          ================================================== */}
-
           <div className="mt-12 sm:mt-16">
             <ConferenceTimeline />
           </div>
 
         </div>
       </section>
-
 
       {/* =====================================================
           HOST INSTITUTE
@@ -648,14 +718,12 @@ const Home: React.FC = () => {
 
           </ScrollReveal>
 
-
           <div className="mb-8 sm:mb-10">
             <StackedCards />
           </div>
 
         </div>
       </section>
-
 
       {/* =====================================================
           INFO CARDS
@@ -756,7 +824,6 @@ const Home: React.FC = () => {
 
             </ScrollReveal>
 
-
             {/* Dates */}
             <ScrollReveal
               variant="3d"
@@ -813,7 +880,6 @@ const Home: React.FC = () => {
               </div>
 
             </ScrollReveal>
-
 
             {/* Scope */}
             <ScrollReveal
@@ -894,7 +960,6 @@ const Home: React.FC = () => {
         </div>
       </section>
 
-
       {/* =====================================================
           IMPORTANT DATES / TABS
       ====================================================== */}
@@ -908,10 +973,6 @@ const Home: React.FC = () => {
         "
       >
 
-        {/* IMPORTANT:
-            TabbedInterface has its own content/interaction.
-            Do not wrap the entire component in ScrollReveal.
-        */}
         <TabbedInterface />
 
       </section>
