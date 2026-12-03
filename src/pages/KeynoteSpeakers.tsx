@@ -23,12 +23,12 @@ const KeynoteSpeakers: React.FC = () => {
         'James Watt School of Engineering\n(Electronic & Nanoscale Engineering)\nResearch Manager\nUniversity of Glasgow, Scotland, U.K',
       image: '/bhavani.jpg',
     },
-    {
-      name: 'Kranti Kumar Appari',
-      title:
-        'Engineering Director | (DMTS)\nFellowship Member, BCS | IEEE Member\nPhD Student in Telecommunications, Andhra University',
-      image: '/kranthi.png',
-    },
+    // {
+    //   name: 'Kranti Kumar Appari',
+    //   title:
+    //     'Engineering Director | (DMTS)\nFellowship Member, BCS | IEEE Member\nPhD Student in Telecommunications, Andhra University',
+    //   image: '/kranthi.png',
+    // },
   ];
 
   const nationalSpeakers = [
@@ -374,12 +374,13 @@ const KeynoteSpeakers: React.FC = () => {
             />
           </ScrollReveal>
 
-          {/* Cards: 2 x 2 on desktop */}
+          {/* Cards: all 3 in one row on desktop */}
           <div
             className="
               grid
               grid-cols-1
               sm:grid-cols-2
+              lg:grid-cols-3
               justify-items-center
               items-stretch
 
@@ -387,7 +388,7 @@ const KeynoteSpeakers: React.FC = () => {
               sm:gap-7
               lg:gap-8
 
-              max-w-4xl
+              max-w-6xl
               mx-auto
             "
           >
