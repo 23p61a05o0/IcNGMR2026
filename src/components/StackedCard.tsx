@@ -43,12 +43,12 @@ const StackedCards = () => {
     {
       src: "/jntudirector.jpg",
       alt: "Auditorium",
-      title: "Invited Honorary Chairperson, Telangana Council of Higher Education (TGCHE), Government of Telangana."
+      title: "Invited Prof. V.Balakista Reddy, Chairman, Telangana Council of Higher Education (TGCHE), Hyderabad, Telangana, for ICNGMR 2026."
     },
     {
       src: "/posterlaunch.png",
       alt: "Auditorium",
-      title: "Poster Launch of ICNGMR"
+      title: "Website Launch of ICNGMR 2026"
     }
   ];
 
