@@ -59,7 +59,8 @@ const nationalAdvisory: Member[] = [
   { name: 'Dr. Nagaraju Baydeti', title: 'NIT, Nagaland' },
   { name: 'Dr. Ripon Patgiri', title: 'NIT, Silchar, Assam' },
   { name: 'Dr. C. R. Rao', title: 'Rtd. Senior Professor, Hyderabad Central University, Telangana' },
-  { name: 'Mr. S. Praveen Kumar', title: 'Dy. General Manager, BEL, Hyderabad' }
+  { name: 'Mr. S. Praveen Kumar', title: 'Dy. General Manager, BEL, Hyderabad' },
+  { name: 'Poonam Agarwal', title: 'Associate Professor, School of Computer & Systems Sciences, Jawaharlal Nehru University (JNU), New Delhi' }
 ];
 
 const organizingCommittee: Member[] = [

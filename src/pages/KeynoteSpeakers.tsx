@@ -20,15 +20,15 @@ const KeynoteSpeakers: React.FC = () => {
     {
       name: 'Dr. Bhavani Prasad Yalagala',
       title:
-        'James Watt School of Engineering\n(Electronic & Nanoscale Engineering)\nResearch Manager\nUniversity of Glasgow, Scotland, U.K',
+        'James Watt School of Engineering\n(Electronic & Nanoscale Engineering)\nResearch Manager\nUniversity of Glasgow, Scotland, U.K.',
       image: '/bhavani.jpg',
     },
-    // {
-    //   name: 'Kranti Kumar Appari',
-    //   title:
-    //     'Engineering Director | (DMTS)\nFellowship Member, BCS | IEEE Member\nPhD Student in Telecommunications, Andhra University',
-    //   image: '/kranthi.png',
-    // },
+    {
+      name: 'Mr. Gopikrishna Pallem',
+      title:
+        'EMBA, MS in AI\nAgile Leader | Product Management\nScaled Agile Transformation & OKR Coach\nUnited States of America',
+      image: '/gopikrishna.png',
+    },
   ];
 
   const nationalSpeakers = [
@@ -374,13 +374,13 @@ const KeynoteSpeakers: React.FC = () => {
             />
           </ScrollReveal>
 
-          {/* Cards: all 3 in one row on desktop */}
+          {/* Cards: 2 in each row on desktop */}
           <div
             className="
               grid
               grid-cols-1
               sm:grid-cols-2
-              lg:grid-cols-3
+              lg:grid-cols-2
               justify-items-center
               items-stretch
 
@@ -388,7 +388,7 @@ const KeynoteSpeakers: React.FC = () => {
               sm:gap-7
               lg:gap-8
 
-              max-w-6xl
+              max-w-4xl
               mx-auto
             "
           >

@@ -22,6 +22,8 @@ const Home: React.FC = () => {
     '/main.png',
     '/01.JPG',
     '/05.JPG',
+    '/jntudirector.jpg',
+    '/posterlaunch.png'
   ];
 
   /* =========================================================

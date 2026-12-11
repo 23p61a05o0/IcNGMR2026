@@ -40,6 +40,16 @@ const StackedCards = () => {
       alt: "Auditorium",
       title: "Prashasan Block"
     },
+    {
+      src: "/jntudirector.jpg",
+      alt: "Auditorium",
+      title: "Invited Honorary Chairperson, Telangana Council of Higher Education (TGCHE), Government of Telangana."
+    },
+    {
+      src: "/posterlaunch.png",
+      alt: "Auditorium",
+      title: "Poster Launch of ICNGMR"
+    }
   ];
 
   const handleNext = () => {
