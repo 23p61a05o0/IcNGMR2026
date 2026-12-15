@@ -1,3 +1,4 @@
+
 import React, { useState } from 'react';
 import {
     MapPin,
@@ -8,7 +9,8 @@ import {
     Calendar,
     UserCheck,
     ChevronDown,
-    Award
+    Award,
+    Download
 } from 'lucide-react';
 import ScrollReveal from '../components/ScrollReveal';
 
@@ -44,7 +46,8 @@ const ContactAndAwards: React.FC = () => {
                 'Recognizing outstanding scholars for their exceptional contributions, innovative research, and significant impact in their respective fields.',
             icon: <Award className="h-7 w-7 sm:h-8 sm:w-8 text-sky-600" />,
             theme: 'from-sky-500/10 to-sky-600/5',
-            accentColor: 'text-sky-600'
+            accentColor: 'text-sky-600',
+            file: '/ICNGMR-BRA.docx'
         },
         {
             id: 'best-women-researcher',
@@ -53,7 +56,8 @@ const ContactAndAwards: React.FC = () => {
                 'Honoring exceptional women researchers whose dedication and work have significantly advanced scientific knowledge and innovation.',
             icon: <UserCheck className="h-7 w-7 sm:h-8 sm:w-8 text-indigo-600" />,
             theme: 'from-indigo-500/10 to-indigo-600/5',
-            accentColor: 'text-indigo-600'
+            accentColor: 'text-indigo-600',
+            file: '/ICNGMR-WRAward.docx'
         },
         {
             id: 'best-teacher',
@@ -62,7 +66,8 @@ const ContactAndAwards: React.FC = () => {
                 'Recognizing outstanding early-career scholars for their innovative contributions and future potential in their respective fields.',
             icon: <GraduationCap className="h-7 w-7 sm:h-8 sm:w-8 text-emerald-600" />,
             theme: 'from-emerald-500/10 to-emerald-600/5',
-            accentColor: 'text-emerald-600'
+            accentColor: 'text-emerald-600',
+            file: '/ICNGMR-YRAward.docx'
         }
     ];
 
@@ -132,19 +137,32 @@ const ContactAndAwards: React.FC = () => {
                                 delay={index * 120}
                                 className="h-full"
                             >
-                                <div className="group relative bg-white rounded-2xl sm:rounded-[2rem] border border-slate-100 p-6 sm:p-8 shadow-md sm:shadow-lg shadow-slate-200/30 md:hover:-translate-y-2.5 md:hover:shadow-2xl md:hover:shadow-sky-500/25 md:hover:border-sky-300 md:hover:scale-[1.01] transition-all duration-500 h-full flex flex-col justify-start cursor-default">
+                                <div className="group relative bg-white rounded-2xl sm:rounded-[2rem] border border-slate-100 p-6 sm:p-8 shadow-md sm:shadow-lg shadow-slate-200/30 md:hover:-translate-y-2.5 md:hover:shadow-2xl md:hover:shadow-sky-500/25 md:hover:border-sky-300 md:hover:scale-[1.01] transition-all duration-500 h-full flex flex-col justify-between">
 
-                                    <div className={`p-3.5 sm:p-4 rounded-xl bg-gradient-to-br ${category.theme} w-fit mb-4 sm:mb-6 shadow-sm group-hover:scale-115 group-hover:rotate-6 transition-all duration-500`}>
-                                        {category.icon}
+                                    <div>
+                                        <div className={`p-3.5 sm:p-4 rounded-xl bg-gradient-to-br ${category.theme} w-fit mb-4 sm:mb-6 shadow-sm group-hover:scale-115 group-hover:rotate-6 transition-all duration-500`}>
+                                            {category.icon}
+                                        </div>
+
+                                        <h3 className="text-lg sm:text-xl font-black text-slate-900 mb-2 sm:mb-3 group-hover:text-sky-600 transition-colors duration-300">
+                                            {category.title}
+                                        </h3>
+
+                                        <p className="text-slate-500 text-xs sm:text-sm font-medium leading-relaxed mb-6">
+                                            {category.description}
+                                        </p>
                                     </div>
 
-                                    <h3 className="text-lg sm:text-xl font-black text-slate-900 mb-2 sm:mb-3 group-hover:text-sky-600 transition-colors duration-300">
-                                        {category.title}
-                                    </h3>
+                                    {/* Download Application Button */}
+                                    <a
+                                        href={category.file}
+                                        download
+                                        className="w-full inline-flex items-center justify-center gap-2 bg-slate-900 text-white py-3 px-4 rounded-xl font-bold text-xs sm:text-sm shadow-md hover:bg-sky-600 hover:shadow-lg hover:-translate-y-0.5 transition-all duration-300"
+                                    >
+                                        <Download className="h-4 w-4" />
+                                        Download Application
+                                    </a>
 
-                                    <p className="text-slate-500 text-xs sm:text-sm font-medium leading-relaxed">
-                                        {category.description}
-                                    </p>
                                 </div>
                             </ScrollReveal>
                         ))}

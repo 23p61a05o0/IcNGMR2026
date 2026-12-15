@@ -1,3 +1,4 @@
+
 import React, { useEffect, useState } from 'react';
 import { Link, useLocation, useNavigate } from 'react-router-dom';
 
@@ -136,7 +137,7 @@ const Navbar: React.FC = () => {
 
   // Announcement text
   const announcement =
-    'PAPER SUBMISSION DEADLINE EXTENDED! SUBMIT YOUR RESEARCH PAPER BY 30TH NOVEMBER 2026.';
+    'Call for Awards: Inviting researchers and professionals worldwide to apply for the ICNGMR 2026 Excellence Awards.';
 
   return (
     <>
@@ -232,50 +233,48 @@ const Navbar: React.FC = () => {
           </div>
 
           {/* =====================================================
-              CONTINUOUS PAPER SUBMISSION ANNOUNCEMENT
+              CONTINUOUS CALL FOR AWARDS ANNOUNCEMENT
           ====================================================== */}
 
+          {/* CALL FOR AWARDS ANNOUNCEMENT TICKER */}
           <Link
-            to="/registration"
-            aria-label="Paper submission deadline extended to 30th November 2026. Go to registration."
+            to="/contact"
+            aria-label="Call for Awards. Go to the awards section."
             className="
-              flex-1 min-w-0 mx-2 sm:mx-5
-              overflow-hidden cursor-pointer
-              announcement-container
-            "
+    flex-1 min-w-0 mx-2 sm:mx-5
+    overflow-hidden cursor-pointer
+  "
           >
             <div className="overflow-hidden w-full">
               <div className="announcement-track">
 
-                {/* First copy */}
                 <span
                   className="
-                    announcement-item
-                    text-yellow-300
-                    font-black
-                    tracking-wider
-                    text-[9px]
-                    sm:text-[11px]
-                    uppercase
-                  "
+          announcement-item
+          text-yellow-300
+          font-black
+          tracking-wider
+          text-[9px]
+          sm:text-[11px]
+          uppercase
+        "
                 >
-                  {announcement}
+                  *** Call for Awards: Inviting researchers and professionals worldwide to apply for the ICNGMR 2026 Excellence Awards. ***
                 </span>
 
-                {/* Duplicate copy for seamless scrolling */}
                 <span
                   className="
-                    announcement-item
-                    text-yellow-300
-                    font-black
-                    tracking-wider
-                    text-[9px]
-                    sm:text-[11px]
-                    uppercase
-                  "
+          announcement-item
+          text-yellow-300
+          font-black
+          tracking-wider
+          text-[9px]
+          sm:text-[11px]
+          uppercase
+        "
                   aria-hidden="true"
                 >
-                  {announcement}
+                  *** Call for Awards: Inviting researchers and professionals worldwide to apply for the ICNGMR 2026 Excellence Awards. ***
                 </span>
 
               </div>
