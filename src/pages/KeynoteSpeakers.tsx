@@ -44,6 +44,12 @@ const KeynoteSpeakers: React.FC = () => {
         'Scientist, Research Centre Imarat (RCI)\nDr. APJ Abdul Kalam Missile Complex\nDRDO, Hyderabad, India',
       image: '/mallikarjun.png',
     },
+    {
+      name: 'Satya Bharat Mudivarthi',
+      title:
+        'Technology Fellow | ISB CTO Fellow | IETE Fellow | IEEE Senior Member | CSI Life Member | AEA Member | Patent Holder',
+      image: '/sathyaBharat.png',
+    }
   ];
 
   /* =========================================================
@@ -482,12 +488,13 @@ const KeynoteSpeakers: React.FC = () => {
             />
           </ScrollReveal>
 
-          {/* Cards: 2 in one row on desktop */}
+          {/* Cards: all 3 in one row on desktop */}
           <div
             className="
               grid
               grid-cols-1
               sm:grid-cols-2
+              lg:grid-cols-3
               justify-items-center
               items-stretch
 
@@ -495,7 +502,7 @@ const KeynoteSpeakers: React.FC = () => {
               sm:gap-7
               lg:gap-8
 
-              max-w-4xl
+              max-w-6xl
               mx-auto
             "
           >
