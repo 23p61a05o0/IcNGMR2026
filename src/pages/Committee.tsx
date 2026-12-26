@@ -80,7 +80,7 @@ const organizingCommittee: Member[] = [
 const steeringCommittee: Member[] = [
 
   { name: 'Dr. N. Srinivas', title: 'Associate Professor, Dept. of C.S.E.' + AFFILIATION },
-  { name: 'Dr. S. Pothalaiah', title: 'Dean, Academic & Planning, Professor, E.C.E.' + AFFILIATION },
+  // { name: 'Dr. S. Pothalaiah', title: 'Dean, Academic & Planning, Professor, E.C.E.' + AFFILIATION },
   { name: 'Dr. S. Sundeep ', title: 'Associate Dean, R&D, Dept. of EEE' + AFFILIATION },
   { name: 'Dr. N. Satyanarayana', title: 'Rtd. Senior Scientist, BARC, Professor of Physics' + AFFILIATION },
   // { name: 'Dr. C. Ramaseshagiri Rao', title: 'Professor, Dept. of C.S.E.' + AFFILIATION },
@@ -96,6 +96,11 @@ const steeringCommittee: Member[] = [
   { name: 'Dr. U. Ramakrishna', title: 'HoD – C.E.' + AFFILIATION },
   { name: 'Dr. P. Kalyani', title: 'HoD – FME' + AFFILIATION },
   { name: 'Mr. K. Naresh Kumar', title: 'Coordinator, IQAC, VBIT' },
+  { name: 'Dr. N. Srinivas', title: 'Associate Professor, Dept. of C.S.E.' + AFFILIATION },
+  { name: 'Dr. G. Sreeram', title: 'Associate DAP ' + AFFILIATION },
+  { name: 'Dr. S. Rajesh', title: 'Associate Dean' + AFFILIATION },
+  { name: 'Dr. T. Swaroopa Rani', title: 'Associate Dean' + AFFILIATION }
+
 
 ];
 

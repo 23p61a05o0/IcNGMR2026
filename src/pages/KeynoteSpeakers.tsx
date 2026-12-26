@@ -29,6 +29,12 @@ const KeynoteSpeakers: React.FC = () => {
         'EMBA, MS in AI\nAgile Leader | Product Management\nScaled Agile Transformation & OKR Coach\nUnited States of America',
       image: '/gopikrishna.png',
     },
+    {
+      name: 'Dr. Raghu B. Korrapati',
+      title:
+        'Fulbright Scholar Specialist & Sr. Professor (USA) Former Higher Education Commissioner (USA), Add. Vice President DXC Technology Company, ',
+      image: '/raghu.png',
+    }
   ];
 
   const nationalSpeakers = [
@@ -49,6 +55,12 @@ const KeynoteSpeakers: React.FC = () => {
       title:
         'Technology Fellow | ISB CTO Fellow | IETE Fellow | IEEE Senior Member | CSI Life Member | AEA Member | Patent Holder',
       image: '/sathyaBharat.png',
+    },
+    {
+      name: 'Dr. Ch. Viswanadham',
+      title:
+        'General Manager, EWLS (BEL - Hyderabad SBU)',
+      image: '/vishwanadham.png',
     }
   ];
 
@@ -380,7 +392,7 @@ const KeynoteSpeakers: React.FC = () => {
             />
           </ScrollReveal>
 
-          {/* Cards: 2 in each row on desktop */}
+          {/* Cards: 2 + 2, with Raghu centered in the last row */}
           <div
             className="
               grid
@@ -399,12 +411,20 @@ const KeynoteSpeakers: React.FC = () => {
             "
           >
             {internationalSpeakers.map((speaker, index) => (
-              <SpeakerCard
+              <div
                 key={speaker.name}
-                speaker={speaker}
-                type="intl"
-                index={index}
-              />
+                className={
+                  index === 4
+                    ? 'sm:col-span-2 w-full flex justify-center'
+                    : 'w-full'
+                }
+              >
+                <SpeakerCard
+                  speaker={speaker}
+                  type="intl"
+                  index={index}
+                />
+              </div>
             ))}
           </div>
         </section>
@@ -488,13 +508,13 @@ const KeynoteSpeakers: React.FC = () => {
             />
           </ScrollReveal>
 
-          {/* Cards: all 3 in one row on desktop */}
+          {/* Cards: 2 in each row */}
           <div
             className="
               grid
               grid-cols-1
               sm:grid-cols-2
-              lg:grid-cols-3
+              lg:grid-cols-2
               justify-items-center
               items-stretch
 
@@ -502,7 +522,7 @@ const KeynoteSpeakers: React.FC = () => {
               sm:gap-7
               lg:gap-8
 
-              max-w-6xl
+              max-w-4xl
               mx-auto
             "
           >

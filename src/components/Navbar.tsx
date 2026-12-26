@@ -135,9 +135,9 @@ const Navbar: React.FC = () => {
     location.pathname.includes('guidelines') ||
     location.pathname === '/review-process';
 
-  // Announcement text
+  // Conference Schedule Announcement
   const announcement =
-    'Call for Awards: Inviting researchers and professionals worldwide to apply for the ICNGMR 2026 Excellence Awards.';
+    'ICNGMR 2026 Conference Schedule is now available! Explore the official programme and session details.';
 
   return (
     <>
@@ -233,48 +233,47 @@ const Navbar: React.FC = () => {
           </div>
 
           {/* =====================================================
-              CONTINUOUS CALL FOR AWARDS ANNOUNCEMENT
+              CONFERENCE SCHEDULE ANNOUNCEMENT
           ====================================================== */}
 
-          {/* CALL FOR AWARDS ANNOUNCEMENT TICKER */}
           <Link
-            to="/contact"
-            aria-label="Call for Awards. Go to the awards section."
+            to="/technical-tracks"
+            aria-label="Conference Schedule is now available. View the schedule."
             className="
-    flex-1 min-w-0 mx-2 sm:mx-5
-    overflow-hidden cursor-pointer
-  "
+              flex-1 min-w-0 mx-2 sm:mx-5
+              overflow-hidden cursor-pointer
+            "
           >
             <div className="overflow-hidden w-full">
               <div className="announcement-track">
 
                 <span
                   className="
-          announcement-item
-          text-yellow-300
-          font-black
-          tracking-wider
-          text-[9px]
-          sm:text-[11px]
-          uppercase
-        "
+                    announcement-item
+                    text-yellow-300
+                    font-black
+                    tracking-wider
+                    text-[9px]
+                    sm:text-[11px]
+                    uppercase
+                  "
                 >
-                  *** Call for Awards: Inviting researchers and professionals worldwide to apply for the ICNGMR 2026 Excellence Awards. ***
+                  *** ICNGMR 2026 Conference Schedule is now available! Explore the official programme and session details. ***
                 </span>
 
                 <span
                   className="
-          announcement-item
-          text-yellow-300
-          font-black
-          tracking-wider
-          text-[9px]
-          sm:text-[11px]
-          uppercase
-        "
+                    announcement-item
+                    text-yellow-300
+                    font-black
+                    tracking-wider
+                    text-[9px]
+                    sm:text-[11px]
+                    uppercase
+                  "
                   aria-hidden="true"
                 >
-                  *** Call for Awards: Inviting researchers and professionals worldwide to apply for the ICNGMR 2026 Excellence Awards. ***
+                  *** ICNGMR 2026 Conference Schedule is now available! Explore the official programme and session details. ***
                 </span>
 
               </div>
